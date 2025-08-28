@@ -13,9 +13,9 @@ let products = [
     material: 'laine',
     description: 'Costume Veste en laine de haute qualité avec une coupe sur mesure. Parfaite pour un look professionnel et élégant.',
     images: [
-      '../images/Homme1.jpg',
-      '../images/Homme1-2.jpg',
-      '../images/Homme1-3.jpg'
+      '/images/Homme1.jpg',
+      '/images/Homme1-2.jpg',
+      '/images/Homme1-3.jpg'
     ]
   },
   {
@@ -27,9 +27,9 @@ let products = [
     material: 'Dentelle',
     description: ' Taille Basse Corset élégante en Dentelle Bordée véritable avec des finitions soignées. Parfaite pour les occasions spéciales.',
     images: [
-      '../images/Femme4.jpg',
-      '../images/Femme4-3.jpg',
-      '../images/Femme4-2.jpg'
+      '/images/Femme4.jpg',
+      '/images/Femme4-3.jpg',
+      '/images/Femme4-2.jpg'
     ]
   },
   {
@@ -41,8 +41,8 @@ let products = [
     material: 'Bazin',
     description: 'Grand boubou de haute qualité avec une coupe sur mesure. Parfaite pour un look professionnel, élégant et Culturel.',
     images: [
-      '../images/Homme2.jpg',
-      '../images/Homme2-2.jpg'
+      '/images/Homme2.jpg',
+      '/images/Homme2-2.jpg'
     ]
   },
   {
@@ -54,9 +54,9 @@ let products = [
     material: 'Dentelle',
     description: 'Corset Moderne en Dentelle Bordée avec des finitions soignées. Coupe moderne et matière respectueuse de l\'environnement.',
     images: [
-      '../images/Femme2-2.jpg',
-      '../images/Femme2-3.jpg',
-      '../images/Femme2.jpg'
+      '/images/Femme2-2.jpg',
+      '/images/Femme2-3.jpg',
+      '/images/Femme2.jpg'
     ]
   },
   {
@@ -68,9 +68,9 @@ let products = [
     material: 'soie',
     description: 'robe en soie véritable avec des finition bien soft. Un must pour votre garde-robe.',
     images: [
-      '../images/Femme3.jpg',
-      '../images/Femme3-2.jpg',
-      '../images/Femme3-3.jpg'
+      '/images/Femme3.jpg',
+      '/images/Femme3-2.jpg',
+      '/images/Femme3-3.jpg'
     ]
   },
   {
@@ -82,8 +82,8 @@ let products = [
     material: 'Bazin',
     description: 'Costume Africain de qualité supérieure avec un ajustement parfait. Confectionné sur mesure pour un confort optimal.',
     images: [
-      '../images/Homme4.jpg',
-      '../images/Homme4-1.jpg',
+      '/images/Homme4.jpg',
+      '/images/Homme4-1.jpg',
     ]
   },
   {
@@ -95,8 +95,8 @@ let products = [
     material: 'Bazin',
     description: 'Grand boubou Africain de qualité supérieure avec un ajustement parfait. Confectionné sur mesure pour un confort optimal.',
     images: [
-      '../images/Homme3.jpg',
-      '../images/Homme3-2.jpg',
+      '/images/Homme3.jpg',
+      '/images/Homme3-2.jpg',
     ]
   },
   {
@@ -108,9 +108,9 @@ let products = [
     material: 'Dentelle',
     description: 'Corset Moderne en Dentelle Bordée avec des finitions soignées. Coupe moderne et matière respectueuse de l\'environnement.',
     images: [
-      '../images/Femme5.jpg',
-      '../images/Femme5-1.jpg',
-      '../images/Femme5-3.jpg'
+      '/images/Femme5.jpg',
+      '/images/Femme5-1.jpg',
+      '/images/Femme5-3.jpg'
     ]
   }
 ];
